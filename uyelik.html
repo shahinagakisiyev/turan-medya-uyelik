@@ -21,7 +21,7 @@ button.g{background:#1d3470}button.d{background:#c93a4a}button.s{padding:6px 10p
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
 /* Supabase > Project Settings > API: Project URL ve "anon public" anahtarı. service_role anahtarını ASLA buraya yazma. */
-const SB_URL='BURAYA_PROJECT_URL', SB_KEY='BURAYA_ANON_KEY';
+const SB_URL='https://jwxfuzfjxziasvwcpuru.supabase.co', SB_KEY='sb_publishable_CkQNVac-0IqwMBme0H8W4w_iHBb0a-q';
 const sb=supabase.createClient(SB_URL,SB_KEY);
 const app=document.getElementById('app');let me=null,rec=false;
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
